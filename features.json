@@ -1,0 +1,5859 @@
+[
+  {
+    "name": "AI Analysis",
+    "canonicalKey": "ai analysis",
+    "aliases": [],
+    "kinds": [
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/AIAnalysis",
+      "/ai-analysis"
+    ],
+    "sourceProjects": [
+      "AIassistant",
+      "ai_business_business_automation",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/assistant",
+      "ai-ml-platforms-dev-tools/automateinternational",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:118",
+        "route": "/ai-analysis",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/AIAnalysis/index.js",
+        "route": "/AIAnalysis",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIassistant",
+        "path": "frontend/src/components/Sidebar.js:8",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "ai_business_business_automation",
+        "path": "frontend/src/app/ai-analysis/page.tsx",
+        "route": "/ai-analysis",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      }
+    ]
+  },
+  {
+    "name": "AI Classify",
+    "canonicalKey": "ai classify",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/AIClassify",
+      "/ai-classify"
+    ],
+    "sourceProjects": [
+      "integrator",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:125",
+        "route": "/ai-classify",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/AIClassify/index.js",
+        "route": "/AIClassify",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "integrator",
+        "path": "backend/src/routes/piiMasking.js:49",
+        "route": "/ai-classify",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      }
+    ]
+  },
+  {
+    "name": "AI Extras",
+    "canonicalKey": "ai extra",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/AIExtras"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/AIExtras.jsx",
+        "route": "/AIExtras",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "AI Usage",
+    "canonicalKey": "ai usage",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/AIUsage",
+      "/ai-usage",
+      "/dashboard/ai-usage"
+    ],
+    "sourceProjects": [
+      "noCodeAIAgency",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/dashboard/ai-usage/page.tsx",
+        "route": "/dashboard/ai-usage",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:154",
+        "route": "/ai-usage",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/AIUsage/index.js",
+        "route": "/AIUsage",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "AI Usage Log",
+    "canonicalKey": "ai log usage",
+    "aliases": [],
+    "kinds": [
+      "model"
+    ],
+    "routes": [],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "model",
+        "sourceProject": "pdfgenius",
+        "path": "src/models/AIUsageLog.js",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Accept",
+    "canonicalKey": "accept",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/reschedule/:id/accept"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/ai.js:74",
+        "route": "/reschedule/:id/accept",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Allocations",
+    "canonicalKey": "allocation",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/allocations"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/ai.js:85",
+        "route": "/allocations",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Appointment Id",
+    "canonicalKey": "appointment id",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/confirmation-pdf/:appointmentId"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/customViews.js:206",
+        "route": "/confirmation-pdf/:appointmentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Approval Workflows",
+    "canonicalKey": "approval workflow",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/approval-workflows"
+    ],
+    "sourceProjects": [
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/(dashboard)/gap/approval-workflows/page.tsx",
+        "route": "/gap/approval-workflows",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ask",
+    "canonicalKey": "ask",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/chats/:id/ask"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/rag.routes.js:85",
+        "route": "/chats/:id/ask",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Autofill From Profile",
+    "canonicalKey": "autofill from profile",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/autofill-from-profile"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/aiExtras.routes.js:39",
+        "route": "/autofill-from-profile",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Batch Processing",
+    "canonicalKey": "batch processing",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/batch-processing"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:176",
+        "route": "/gap/batch-processing",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Buffer",
+    "canonicalKey": "buffer",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/buffer"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/ai.js:56",
+        "route": "/buffer",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Buffer Optimizer",
+    "canonicalKey": "buffer optimizer",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/BufferOptimizer",
+      "/ai/buffer-optimizer"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/App.jsx:75",
+        "route": "/ai/buffer-optimizer",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/components/Layout.jsx:19",
+        "route": "/ai/buffer-optimizer",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/AIFeatures.jsx:7",
+        "route": "/ai/buffer-optimizer",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/BufferOptimizer.jsx",
+        "route": "/BufferOptimizer",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/Dashboard.jsx:18",
+        "route": "/ai/buffer-optimizer",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Builder",
+    "canonicalKey": "builder",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/dashboard/builder"
+    ],
+    "sourceProjects": [
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/dashboard/builder/page.tsx",
+        "route": "/dashboard/builder",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Bulk Delete",
+    "canonicalKey": "bulk",
+    "aliases": [
+      "Bulk",
+      "Bulk Update"
+    ],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/agents/bulk-delete",
+      "/agents/bulk-update",
+      "/ai/faqs/bulk",
+      "/articles/bulk-delete",
+      "/articles/bulk-update",
+      "/bulk",
+      "/bulk-delete",
+      "/bulk-update",
+      "/categories/bulk-delete",
+      "/confirmation-dialogs/bulk-delete",
+      "/conversations/bulk-delete",
+      "/csv-exports/bulk-delete",
+      "/email-verifications/bulk-delete",
+      "/forms/bulk-delete",
+      "/forms/bulk-update",
+      "/input-sanitization-rules/bulk-delete",
+      "/integrations/bulk-delete",
+      "/logs/bulk-delete",
+      "/notifications/bulk-delete",
+      "/password-changes/bulk-delete",
+      "/password-resets/bulk-delete",
+      "/password-strength-rules/bulk-delete",
+      "/pdf-exports/bulk-delete",
+      "/reports/bulk-delete",
+      "/sessions/:id/events/bulk",
+      "/tables/bulk-delete",
+      "/tags/bulk-delete",
+      "/tasks/bulk-delete",
+      "/tasks/bulk-update",
+      "/teams/bulk-delete",
+      "/templates/bulk-delete",
+      "/users/bulk-delete",
+      "/users/bulk-update"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP",
+      "AIEmailTriageResponseAgent",
+      "AIKnowledgeBaseWikiGenerator",
+      "AIWorkflowCapture",
+      "AiBusinessAutomation",
+      "ai_business_business_automation",
+      "document_management",
+      "multi_agents",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/automateinternational",
+      "ai-ml-platforms-dev-tools/code-interpreter",
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure",
+      "ai-ml-platforms-dev-tools/mcp-server",
+      "ai-ml-platforms-dev-tools/meeting-agent",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged",
+      "ai-ml-platforms-dev-tools/product-management-copilot"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "backend/routes/recordings.js:112",
+        "route": "/sessions/:id/events/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/appointments.js:96",
+        "route": "/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/categories.js:14",
+        "route": "/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/contacts.js:15",
+        "route": "/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/nlp.js:32",
+        "route": "/logs/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/reminders.js:14",
+        "route": "/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/comparison.routes.js:138",
+        "route": "/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/documents.routes.js:298",
+        "route": "/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/extraction.routes.js:295",
+        "route": "/tables/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/extraction.routes.js:526",
+        "route": "/forms/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/appointments.js:97",
+        "route": "/bulk-update",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/documents.routes.js:345",
+        "route": "/bulk-update",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/extraction.routes.js:565",
+        "route": "/forms/bulk-update",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:208",
+        "route": "/ai/faqs/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:114",
+        "route": "/notifications/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:145",
+        "route": "/users/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:40",
+        "route": "/articles/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:53",
+        "route": "/categories/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:61",
+        "route": "/tags/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:69",
+        "route": "/templates/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:77",
+        "route": "/teams/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:41",
+        "route": "/articles/bulk-update",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/confirmation-dialogs.ts:141",
+        "route": "/confirmation-dialogs/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/csv-exports.ts:160",
+        "route": "/csv-exports/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/email-verifications.ts:161",
+        "route": "/email-verifications/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/input-sanitization-rules.ts:142",
+        "route": "/input-sanitization-rules/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/password-changes.ts:160",
+        "route": "/password-changes/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/password-resets.ts:161",
+        "route": "/password-resets/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/password-strength-rules.ts:141",
+        "route": "/password-strength-rules/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/pdf-exports.ts:161",
+        "route": "/pdf-exports/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/users.ts:426",
+        "route": "/users/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIEmailTriageResponseAgent",
+        "path": "backend/src/routes/analytics.js:226",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIEmailTriageResponseAgent",
+        "path": "backend/src/routes/categories.js:157",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIEmailTriageResponseAgent",
+        "path": "backend/src/routes/contacts.js:178",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIEmailTriageResponseAgent",
+        "path": "backend/src/routes/drafts.js:253",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIEmailTriageResponseAgent",
+        "path": "backend/src/routes/emails.js:217",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIEmailTriageResponseAgent",
+        "path": "backend/src/routes/labels.js:145",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIEmailTriageResponseAgent",
+        "path": "backend/src/routes/rules.js:190",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIEmailTriageResponseAgent",
+        "path": "backend/src/routes/templates.js:166",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/crud.js:169",
+        "route": "/agents/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/crud.js:236",
+        "route": "/tasks/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/crud.js:301",
+        "route": "/templates/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/crud.js:350",
+        "route": "/conversations/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/crud.js:399",
+        "route": "/reports/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/crud.js:448",
+        "route": "/integrations/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/crud.js:482",
+        "route": "/notifications/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/crud.js:92",
+        "route": "/users/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/crud.js:103",
+        "route": "/users/bulk-update",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/crud.js:177",
+        "route": "/agents/bulk-update",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/crud.js:244",
+        "route": "/tasks/bulk-update",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/bids.ts:46",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/bids.ts:61",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/compliance.ts:77",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/compliance.ts:92",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/contracts.ts:55",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/contracts.ts:70",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/products.ts:48",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/products.ts:63",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/rfps.ts:55",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/rfps.ts:70",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/savings.ts:56",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/savings.ts:71",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/spend.ts:55",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/spend.ts:70",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/vendors.ts:46",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/vendors.ts:61",
+        "route": "/bulk",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiBusinessAutomation",
+        "path": "backend/src/middleware/routeHelper.js:64",
+        "route": "/bulk-delete",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiBusinessAutomation",
+        "path": "backend/src/middleware/routeHelper.js:83",
+        "route": "/bulk-update",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      }
+    ]
+  },
+  {
+    "name": "Cancellation Predict",
+    "canonicalKey": "cancellation predict",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/cancellation-predict"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/aiBacklog.js:17",
+        "route": "/cancellation-predict",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Check Conflicts",
+    "canonicalKey": "check conflict",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/check-conflicts"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/nlp.js:43",
+        "route": "/check-conflicts",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Clause Key",
+    "canonicalKey": "clause key",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/:comparisonId/clauses/:clauseKey"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/redline.routes.js:56",
+        "route": "/:comparisonId/clauses/:clauseKey",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Clients",
+    "canonicalKey": "client",
+    "aliases": [],
+    "kinds": [
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/dashboard/clients"
+    ],
+    "sourceProjects": [
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "navigation",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/components/layout/Sidebar.tsx:55",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/dashboard/clients/page.tsx",
+        "route": "/dashboard/clients",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Collaboration Commenting",
+    "canonicalKey": "collaboration commenting",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/collaboration-commenting"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:173",
+        "route": "/gap/collaboration-commenting",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Command",
+    "canonicalKey": "command",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/command"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/voice.js:17",
+        "route": "/command",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Comparison",
+    "canonicalKey": "comparison",
+    "aliases": [],
+    "kinds": [
+      "model",
+      "page"
+    ],
+    "routes": [
+      "/Comparison",
+      "/comparison",
+      "/comparisons"
+    ],
+    "sourceProjects": [
+      "AIDigitalTwinPlatform",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged",
+      "ai-ml-platforms-dev-tools/rag-platform"
+    ],
+    "evidence": [
+      {
+        "kind": "model",
+        "sourceProject": "pdfgenius",
+        "path": "src/models/Comparison.js",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:97",
+        "route": "/comparison",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/Comparison/index.js",
+        "route": "/Comparison",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/search.routes.js:74",
+        "route": "/comparisons",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIDigitalTwinPlatform",
+        "path": "client/src/App.jsx:88",
+        "route": "/comparison",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIDigitalTwinPlatform",
+        "path": "client/src/components/Sidebar.jsx:23",
+        "route": "/comparison",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIDigitalTwinPlatform",
+        "path": "client/src/pages/Dashboard.jsx:23",
+        "route": "/comparison",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
+      }
+    ]
+  },
+  {
+    "name": "Comparison Id",
+    "canonicalKey": "comparison id",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/:comparisonId"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/redline.routes.js:11",
+        "route": "/:comparisonId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Compliance Audit Log",
+    "canonicalKey": "audit compliance log",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/compliance-audit-log"
+    ],
+    "sourceProjects": [
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/(dashboard)/gap/compliance-audit-log/page.tsx",
+        "route": "/gap/compliance-audit-log",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Compliance Check",
+    "canonicalKey": "check compliance",
+    "aliases": [
+      "Check Compliance"
+    ],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/:id/compliance-check",
+      "/check-compliance",
+      "/compliance-check"
+    ],
+    "sourceProjects": [
+      "AIMonitorrealtimeaudi",
+      "AIassistant",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/assistant",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged",
+      "ai-ml-platforms-dev-tools/synthetic-data-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/aiExtras.routes.js:61",
+        "route": "/compliance-check",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMonitorrealtimeaudi",
+        "path": "server/routes/ai.js:196",
+        "route": "/check-compliance",
+        "originApp": "ai-ml-platforms-dev-tools/synthetic-data-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIassistant",
+        "path": "backend/routes/reports.js:327",
+        "route": "/:id/compliance-check",
+        "originApp": "ai-ml-platforms-dev-tools/assistant"
+      }
+    ]
+  },
+  {
+    "name": "Conflict Resolver",
+    "canonicalKey": "conflict resolver",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/ConflictResolver",
+      "/ai/conflict-resolver"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/App.jsx:79",
+        "route": "/ai/conflict-resolver",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/components/Layout.jsx:23",
+        "route": "/ai/conflict-resolver",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/ConflictResolver.jsx",
+        "route": "/ConflictResolver",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/Dashboard.jsx:22",
+        "route": "/ai/conflict-resolver",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Conflicts",
+    "canonicalKey": "conflict",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/conflicts"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/ai.js:93",
+        "route": "/conflicts",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Convert",
+    "canonicalKey": "convert",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/convert",
+      "/v1/convert"
+    ],
+    "sourceProjects": [
+      "AIAutomateinternational",
+      "AICodeInterpreter",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/automateinternational",
+      "ai-ml-platforms-dev-tools/code-interpreter",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICodeInterpreter",
+        "path": "backend/routes/ai.js:174",
+        "route": "/convert",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/APIDocumentation/index.js:64",
+        "route": "/v1/convert",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAutomateinternational",
+        "path": "backend/routes/currencies.js:6",
+        "route": "/convert",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      }
+    ]
+  },
+  {
+    "name": "Convert Document",
+    "canonicalKey": "convert document",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/convert-document"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/document.routes.js:32",
+        "route": "/convert-document",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Deployment Anomaly Detection",
+    "canonicalKey": "anomaly deployment detection",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/deployment-anomaly-detection"
+    ],
+    "sourceProjects": [
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/(dashboard)/gap/deployment-anomaly-detection/page.tsx",
+        "route": "/gap/deployment-anomaly-detection",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Dispatch Reminders",
+    "canonicalKey": "dispatch reminder",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/dispatch-reminders"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/customViews.js:126",
+        "route": "/dispatch-reminders",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Document Chunk",
+    "canonicalKey": "chunk document",
+    "aliases": [],
+    "kinds": [
+      "model"
+    ],
+    "routes": [],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "model",
+        "sourceProject": "pdfgenius",
+        "path": "src/models/DocumentChunk.js",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Document Id",
+    "canonicalKey": "document id",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/:documentId",
+      "/:id/apply/:documentId",
+      "/analyze/:documentId",
+      "/auto-tagging/:documentId",
+      "/check/:documentId",
+      "/classify/:documentId",
+      "/compliance-check/:documentId",
+      "/compliance-risk/:documentId",
+      "/document/:documentId",
+      "/extract/:documentId",
+      "/feedback/critical/:documentId",
+      "/forms/:documentId",
+      "/index/:documentId",
+      "/redaction-suggestions/:documentId",
+      "/start/:documentId",
+      "/suggest/:documentId",
+      "/summarize/:documentId",
+      "/tables/:documentId",
+      "/translate/:documentId",
+      "/version-plain-english/:documentId"
+    ],
+    "sourceProjects": [
+      "document_management",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged",
+      "ai-ml-platforms-dev-tools/product-management-copilot"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/ai.routes.js:129",
+        "route": "/extract/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/ai.routes.js:220",
+        "route": "/analyze/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/ai.routes.js:34",
+        "route": "/summarize/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/ai.routes.js:593",
+        "route": "/classify/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/ai.routes.js:655",
+        "route": "/compliance-check/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/ai.routes.js:719",
+        "route": "/translate/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/ai.routes.js:784",
+        "route": "/redaction-suggestions/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/autofill.routes.js:14",
+        "route": "/suggest/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/autofill.routes.js:82",
+        "route": "/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/extraction.routes.js:16",
+        "route": "/tables/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/extraction.routes.js:336",
+        "route": "/forms/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/extraction.routes.js:385",
+        "route": "/forms/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/extraction.routes.js:65",
+        "route": "/tables/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/mapReduce.routes.js:13",
+        "route": "/summarize/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/mapReduce.routes.js:66",
+        "route": "/index/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/templates.routes.js:90",
+        "route": "/:id/apply/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/classification.ts:124",
+        "route": "/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/classification.ts:90",
+        "route": "/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/compliance.ts:131",
+        "route": "/check/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/compliance.ts:145",
+        "route": "/check/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/customFeatures.ts:32",
+        "route": "/auto-tagging/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/customFeatures.ts:47",
+        "route": "/compliance-risk/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/customFeatures.ts:62",
+        "route": "/version-plain-english/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/eightStageWorkflow.ts:223",
+        "route": "/document/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/eightStageWorkflow.ts:27",
+        "route": "/start/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/feedbackProcessor.ts:12",
+        "route": "/feedback/critical/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/redactSuggestions.ts:126",
+        "route": "/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/redactSuggestions.ts:92",
+        "route": "/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/versionSummary.ts:103",
+        "route": "/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/versionSummary.ts:86",
+        "route": "/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/workflow-instances.ts:15",
+        "route": "/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/workflow-instances.ts:198",
+        "route": "/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "document_management",
+        "path": "lost/backup-20251015-153946/feedbackProcessor.ts:12",
+        "route": "/feedback/critical/:documentId",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      }
+    ]
+  },
+  {
+    "name": "Document Template",
+    "canonicalKey": "document template",
+    "aliases": [],
+    "kinds": [
+      "model"
+    ],
+    "routes": [],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "model",
+        "sourceProject": "pdfgenius",
+        "path": "src/models/DocumentTemplate.js",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Duration Predict",
+    "canonicalKey": "duration predict",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/duration-predict"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/aiExtras.js:25",
+        "route": "/duration-predict",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/aiExtras.js:26",
+        "route": "/duration-predict",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Esign Integration",
+    "canonicalKey": "esign integration",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/esign-integration"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:177",
+        "route": "/gap/esign-integration",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Extracted Table",
+    "canonicalKey": "extracted table",
+    "aliases": [],
+    "kinds": [
+      "model"
+    ],
+    "routes": [],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "model",
+        "sourceProject": "pdfgenius",
+        "path": "src/models/ExtractedTable.js",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Extras",
+    "canonicalKey": "extra",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/ai/extras"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/App.jsx:80",
+        "route": "/ai/extras",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/components/Layout.jsx:24",
+        "route": "/ai/extras",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Field Id",
+    "canonicalKey": "field id",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/forms/:fieldId"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/extraction.routes.js:425",
+        "route": "/forms/:fieldId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/extraction.routes.js:611",
+        "route": "/forms/:fieldId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Finalize",
+    "canonicalKey": "finalize",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/:comparisonId/finalize",
+      "/:id/finalize"
+    ],
+    "sourceProjects": [
+      "AIassistant",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/assistant",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/redline.routes.js:86",
+        "route": "/:comparisonId/finalize",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIassistant",
+        "path": "backend/routes/reports.js:272",
+        "route": "/:id/finalize",
+        "originApp": "ai-ml-platforms-dev-tools/assistant"
+      }
+    ]
+  },
+  {
+    "name": "Followup",
+    "canonicalKey": "followup",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/followup"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/ai.js:99",
+        "route": "/followup",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Forgot Password",
+    "canonicalKey": "forgot password",
+    "aliases": [
+      "Forgot Password Page"
+    ],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/ForgotPassword",
+      "/ForgotPasswordPage",
+      "/api/auth/forgot-password",
+      "/auth/forgot-password",
+      "/forgot-password"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP",
+      "AIDynamiclocationaware",
+      "AIEmailTriageResponseAgent",
+      "AIKnowledgeBaseWikiGenerator",
+      "AIOnboardingFlowCreator",
+      "AIProductivityHub",
+      "AiBusinessAutomation",
+      "AiDataAnalyst",
+      "aIDocumentationAssistant",
+      "ai_business_business_automation",
+      "merged2",
+      "multi_agents",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/automateinternational",
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure",
+      "ai-ml-platforms-dev-tools/dynamiclocationaware",
+      "ai-ml-platforms-dev-tools/mcp-server",
+      "ai-ml-platforms-dev-tools/meeting-agent",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged",
+      "ai-ml-platforms-dev-tools/product-management-copilot",
+      "ai-ml-platforms-dev-tools/software-for-agents-merged",
+      "ai-ml-platforms-dev-tools/synthetic-data-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/auth.js:15",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/App.jsx:59",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/ForgotPassword.jsx",
+        "route": "/ForgotPassword",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:70",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/ForgotPassword/index.js",
+        "route": "/ForgotPassword",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/auth.routes.js:176",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIOnboardingFlowCreator",
+        "path": "backend/src/routes/index.js:30",
+        "route": "/auth/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:31",
+        "route": "/auth/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/App.js:71",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/FeatureShowcase.js:14",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/ForgotPassword.js",
+        "route": "/ForgotPassword",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "aIDocumentationAssistant",
+        "path": "src/pages/api/auth/forgot-password.ts",
+        "route": "/api/auth/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "aIDocumentationAssistant",
+        "path": "src/pages/forgot-password.tsx",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIProductivityHub",
+        "path": "backend/routes/auth.js:130",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIProductivityHub",
+        "path": "frontend/src/pages/ForgotPassword.js",
+        "route": "/ForgotPassword",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIEmailTriageResponseAgent",
+        "path": "backend/src/routes/auth.js:101",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiDataAnalyst",
+        "path": "backend/src/routes/auth.js:189",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/synthetic-data-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDynamiclocationaware",
+        "path": "server/routes/auth.js:84",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/auth.js:73",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "multi_agents",
+        "path": "src/App.js:91",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiBusinessAutomation",
+        "path": "backend/src/routes/auth.js:96",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/auth.ts:294",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "merged2",
+        "path": "energy-environment-agriculture/unified/original-source/AIAgricultureAssistant/backend/routes/auth.js:177",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "merged2",
+        "path": "energy-environment-agriculture/unified/original-source/AIAgricultureAssistant/frontend/src/App.js:75",
+        "route": "/forgot-password",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "merged2",
+        "path": "energy-environment-agriculture/unified/original-source/AIAgricultureAssistant/frontend/src/pages/ForgotPasswordPage.jsx",
+        "route": "/ForgotPasswordPage",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      }
+    ]
+  },
+  {
+    "name": "Form Autofill",
+    "canonicalKey": "autofill form",
+    "aliases": [],
+    "kinds": [
+      "model"
+    ],
+    "routes": [],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "model",
+        "sourceProject": "pdfgenius",
+        "path": "src/models/FormAutofill.js",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Form Extraction",
+    "canonicalKey": "extraction form",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/FormExtraction",
+      "/form-extraction"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:111",
+        "route": "/form-extraction",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/FormExtraction/index.js",
+        "route": "/FormExtraction",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Form Field",
+    "canonicalKey": "field form",
+    "aliases": [],
+    "kinds": [
+      "model",
+      "page"
+    ],
+    "routes": [
+      "/form-fields"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "model",
+        "sourceProject": "pdfgenius",
+        "path": "src/models/FormField.js",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/search.routes.js:172",
+        "route": "/form-fields",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap AI Agent Style Scheduling Assistant",
+    "canonicalKey": "agent ai assistant gap scheduling style",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapAiAgentStyleSchedulingAssistant"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/GapAiAgentStyleSchedulingAssistant.jsx",
+        "route": "/GapAiAgentStyleSchedulingAssistant",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap AI Cancellation Prediction",
+    "canonicalKey": "ai cancellation gap prediction",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapAiCancellationPrediction"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/GapAiCancellationPrediction.jsx",
+        "route": "/GapAiCancellationPrediction",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap AI Customer Satisfaction Scoring Review",
+    "canonicalKey": "ai customer gap review satisfaction scoring",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapAiCustomerSatisfactionScoringReview"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/GapAiCustomerSatisfactionScoringReview.jsx",
+        "route": "/GapAiCustomerSatisfactionScoringReview",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap AI Optimal Time Suggestion Combining",
+    "canonicalKey": "ai combining gap optimal suggestion time",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapAiOptimalTimeSuggestionCombining"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/GapAiOptimalTimeSuggestionCombining.jsx",
+        "route": "/GapAiOptimalTimeSuggestionCombining",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap AI Travel Time Estimation Factoring",
+    "canonicalKey": "ai estimation factoring gap time travel",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapAiTravelTimeEstimationFactoring"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/GapAiTravelTimeEstimationFactoring.jsx",
+        "route": "/GapAiTravelTimeEstimationFactoring",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Batch Processing Page",
+    "canonicalKey": "batch gap processing",
+    "aliases": [
+      "Gap Batch Processing"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-batch-processing",
+      "/gap/GapBatchProcessingPage"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/gap-features.js:101",
+        "route": "/gap-batch-processing",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/gap/GapBatchProcessingPage.jsx",
+        "route": "/gap/GapBatchProcessingPage",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Collaboration Commenting Page",
+    "canonicalKey": "collaboration commenting gap",
+    "aliases": [
+      "Gap Collaboration Commenting"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-collaboration-commenting",
+      "/gap/GapCollaborationCommentingPage"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/gap-features.js:80",
+        "route": "/gap-collaboration-commenting",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/gap/GapCollaborationCommentingPage.jsx",
+        "route": "/gap/GapCollaborationCommentingPage",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Esign Integration Page",
+    "canonicalKey": "esign gap integration",
+    "aliases": [
+      "Gap Esign Integration"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-esign-integration",
+      "/gap/GapEsignIntegrationPage"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/gap-features.js:108",
+        "route": "/gap-esign-integration",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/gap/GapEsignIntegrationPage.jsx",
+        "route": "/gap/GapEsignIntegrationPage",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Google Calendar Outlook Bi Directional",
+    "canonicalKey": "bi calendar directional gap google outlook",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapGoogleCalendarOutlookBiDirectional"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/GapGoogleCalendarOutlookBiDirectional.jsx",
+        "route": "/GapGoogleCalendarOutlookBiDirectional",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Live Calendar System Sync Outlook",
+    "canonicalKey": "calendar gap live outlook sync",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapLiveCalendarSystemSyncOutlook"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/GapLiveCalendarSystemSyncOutlook.jsx",
+        "route": "/GapLiveCalendarSystemSyncOutlook",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Native Sms Email Delivery",
+    "canonicalKey": "delivery email gap native sms",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNativeSmsEmailDelivery"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/GapNativeSmsEmailDelivery.jsx",
+        "route": "/GapNativeSmsEmailDelivery",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Ocr Pipeline Page",
+    "canonicalKey": "gap ocr pipeline",
+    "aliases": [
+      "Gap Ocr Pipeline"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-ocr-pipeline",
+      "/gap/GapOcrPipelinePage"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/gap-features.js:34",
+        "route": "/gap-ocr-pipeline",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/gap/GapOcrPipelinePage.jsx",
+        "route": "/gap/GapOcrPipelinePage",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Outbound Webhooks",
+    "canonicalKey": "gap outbound webhook",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapOutboundWebhooks"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP",
+      "AIAutonomousWebScrapingAgent",
+      "AIassistant",
+      "merged2"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/assistant",
+      "ai-ml-platforms-dev-tools/automateinternational",
+      "ai-ml-platforms-dev-tools/meeting-agent",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/GapOutboundWebhooks.jsx",
+        "route": "/GapOutboundWebhooks",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAutonomousWebScrapingAgent",
+        "path": "frontend/src/pages/GapOutboundWebhooks.js",
+        "route": "/GapOutboundWebhooks",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIassistant",
+        "path": "frontend/src/pages/GapOutboundWebhooks.js",
+        "route": "/GapOutboundWebhooks",
+        "originApp": "ai-ml-platforms-dev-tools/assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "merged2",
+        "path": "energy-environment-agriculture/unified/original-source/AIAgricultureAssistant/frontend/src/pages/GapOutboundWebhooks.jsx",
+        "route": "/GapOutboundWebhooks",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      }
+    ]
+  },
+  {
+    "name": "Gap Payment Collection Show Fee Charging",
+    "canonicalKey": "charging collection fee gap payment show",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapPaymentCollectionShowFeeCharging"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/GapPaymentCollectionShowFeeCharging.jsx",
+        "route": "/GapPaymentCollectionShowFeeCharging",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Payment Pre Auth Show Fees",
+    "canonicalKey": "auth fees gap payment pre show",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapPaymentPreAuthShowFees"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/GapPaymentPreAuthShowFees.jsx",
+        "route": "/GapPaymentPreAuthShowFees",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Pdf Classifier Page",
+    "canonicalKey": "classifier gap pdf",
+    "aliases": [
+      "Gap Pdf Classifier"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-pdf-classifier",
+      "/gap/GapPdfClassifierPage"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/gap-features.js:45",
+        "route": "/gap-pdf-classifier",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/gap/GapPdfClassifierPage.jsx",
+        "route": "/gap/GapPdfClassifierPage",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Proactive Cancellation Prevention Outreach",
+    "canonicalKey": "cancellation gap outreach prevention proactive",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapProactiveCancellationPreventionOutreach"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/GapProactiveCancellationPreventionOutreach.jsx",
+        "route": "/GapProactiveCancellationPreventionOutreach",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Sso Enterprise Page",
+    "canonicalKey": "enterprise gap sso",
+    "aliases": [
+      "Gap Sso Enterprise"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-sso-enterprise",
+      "/gap/GapSsoEnterprisePage"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/gap-features.js:115",
+        "route": "/gap-sso-enterprise",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/gap/GapSsoEnterprisePage.jsx",
+        "route": "/gap/GapSsoEnterprisePage",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Structured Export Page",
+    "canonicalKey": "export gap structured",
+    "aliases": [
+      "Gap Structured Export"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-structured-export",
+      "/gap/GapStructuredExportPage"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/gap-features.js:67",
+        "route": "/gap-structured-export",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/gap/GapStructuredExportPage.jsx",
+        "route": "/gap/GapStructuredExportPage",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Team Collaboration Features",
+    "canonicalKey": "collaboration gap team",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapTeamCollaborationFeatures"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/GapTeamCollaborationFeatures.jsx",
+        "route": "/GapTeamCollaborationFeatures",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Translation Rag Page",
+    "canonicalKey": "gap rag translation",
+    "aliases": [
+      "Gap Translation Rag"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-translation-rag",
+      "/gap/GapTranslationRagPage"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/gap-features.js:56",
+        "route": "/gap-translation-rag",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/gap/GapTranslationRagPage.jsx",
+        "route": "/gap/GapTranslationRagPage",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Versioning Page",
+    "canonicalKey": "gap versioning",
+    "aliases": [
+      "Gap Versioning"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapVersioning",
+      "/gap-versioning",
+      "/gap/GapVersioningPage"
+    ],
+    "sourceProjects": [
+      "company-brain",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/gap-features.js:87",
+        "route": "/gap-versioning",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/gap/GapVersioningPage.jsx",
+        "route": "/gap/GapVersioningPage",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "company-brain",
+        "path": "frontend/src/pages/GapVersioning.tsx",
+        "route": "/GapVersioning",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
+    "name": "Gap Watermarking Drm Page",
+    "canonicalKey": "drm gap watermarking",
+    "aliases": [
+      "Gap Watermarking Drm"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-watermarking-drm",
+      "/gap/GapWatermarkingDrmPage"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/gap-features.js:94",
+        "route": "/gap-watermarking-drm",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/gap/GapWatermarkingDrmPage.jsx",
+        "route": "/gap/GapWatermarkingDrmPage",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Gap Zoom Teams Video Conference Integration",
+    "canonicalKey": "conference gap integration teams video zoom",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapZoomTeamsVideoConferenceIntegration"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/GapZoomTeamsVideoConferenceIntegration.jsx",
+        "route": "/GapZoomTeamsVideoConferenceIntegration",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Generate Title",
+    "canonicalKey": "generate title",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/generate-title"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/nlp.js:45",
+        "route": "/generate-title",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Heatmap",
+    "canonicalKey": "heatmap",
+    "aliases": [
+      "Feature Heatmap",
+      "Tool Heatmap"
+    ],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/feature-heatmap",
+      "/heatmap",
+      "/tool-heatmap"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP",
+      "AIDynamiclocationaware",
+      "AIEmailTriageResponseAgent",
+      "AIOnboardingFlowCreator",
+      "AIProjectManager",
+      "mcpServer",
+      "saas-challengers"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/browser-extension-platform",
+      "ai-ml-platforms-dev-tools/dynamiclocationaware",
+      "ai-ml-platforms-dev-tools/luran-ai",
+      "ai-ml-platforms-dev-tools/mcp-server",
+      "ai-ml-platforms-dev-tools/meeting-agent",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged",
+      "ai-ml-platforms-dev-tools/software-for-agents-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/aiExtras.js:29",
+        "route": "/heatmap",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/customViews.js:67",
+        "route": "/heatmap",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIOnboardingFlowCreator",
+        "path": "backend/src/routes/customViews.js:164",
+        "route": "/heatmap",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "saas-challengers",
+        "path": "backend/routes/customViews.js:97",
+        "route": "/feature-heatmap",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIProjectManager",
+        "path": "backend/routes/customViews.js:69",
+        "route": "/heatmap",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIEmailTriageResponseAgent",
+        "path": "backend/src/routes/customViews.js:150",
+        "route": "/heatmap",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDynamiclocationaware",
+        "path": "server/routes/aiExtra.js:355",
+        "route": "/heatmap",
+        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "mcpServer",
+        "path": "backend/routes/customViews.js:89",
+        "route": "/tool-heatmap",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      }
+    ]
+  },
+  {
+    "name": "Layout",
+    "canonicalKey": "layout",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/",
+      "/dashboard"
+    ],
+    "sourceProjects": [
+      "ai-enterprise-agent-testing-sandbox",
+      "ai_business_business_automation",
+      "document_management",
+      "luranAI",
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/agent-observability-plus",
+      "ai-ml-platforms-dev-tools/automateinternational",
+      "ai-ml-platforms-dev-tools/luran-ai",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged",
+      "ai-ml-platforms-dev-tools/product-management-copilot"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/dashboard/layout.tsx",
+        "route": "/dashboard",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/layout.tsx",
+        "route": "/",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/layout.tsx",
+        "route": "/",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "luranAI",
+        "path": "src/app/layout.tsx",
+        "route": "/",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "document_management",
+        "path": "frontend/src/app/layout.tsx",
+        "route": "/",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "ai-enterprise-agent-testing-sandbox",
+        "path": "frontend/src/app/(protected)/layout.tsx",
+        "route": "/",
+        "originApp": "ai-ml-platforms-dev-tools/agent-observability-plus"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "ai-enterprise-agent-testing-sandbox",
+        "path": "frontend/src/app/layout.tsx",
+        "route": "/",
+        "originApp": "ai-ml-platforms-dev-tools/agent-observability-plus"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "ai_business_business_automation",
+        "path": "frontend/src/app/(dashboard)/layout.tsx",
+        "route": "/",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "ai_business_business_automation",
+        "path": "frontend/src/app/layout.tsx",
+        "route": "/",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      }
+    ]
+  },
+  {
+    "name": "Legal",
+    "canonicalKey": "legal",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/Documents/Legal",
+      "/Legal",
+      "/legal"
+    ],
+    "sourceProjects": [
+      "document_management",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged",
+      "ai-ml-platforms-dev-tools/product-management-copilot"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:78",
+        "route": "/legal",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/Legal.js",
+        "route": "/Legal",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/prisma/seed-complete.ts:520",
+        "route": "/Documents/Legal",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "document_management",
+        "path": "database/seed.js:215",
+        "route": "/Documents/Legal",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      }
+    ]
+  },
+  {
+    "name": "Liberation Sans Bold Italic Ttf",
+    "canonicalKey": "bold italic liberation sans ttf",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "LiberationSans-BoldItalic.ttf"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "public/pdf.worker.min.js:22",
+        "route": "LiberationSans-BoldItalic.ttf",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Liberation Sans Bold Ttf",
+    "canonicalKey": "bold liberation sans ttf",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "LiberationSans-Bold.ttf"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "public/pdf.worker.min.js:22",
+        "route": "LiberationSans-Bold.ttf",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Liberation Sans Italic Ttf",
+    "canonicalKey": "italic liberation sans ttf",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "LiberationSans-Italic.ttf"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "public/pdf.worker.min.js:22",
+        "route": "LiberationSans-Italic.ttf",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Liberation Sans Regular Ttf",
+    "canonicalKey": "liberation regular sans ttf",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "LiberationSans-Regular.ttf"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "public/pdf.worker.min.js:22",
+        "route": "LiberationSans-Regular.ttf",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Logout",
+    "canonicalKey": "logout",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/api/auth/logout",
+      "/auth/logout",
+      "/logout"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP",
+      "AIKnowledgeBaseWikiGenerator",
+      "AIOnboardingFlowCreator",
+      "AIProductivityHub",
+      "AiBusinessAutomation",
+      "AiDataAnalyst",
+      "aIDocumentationAssistant",
+      "ai_business_business_automation",
+      "document_management",
+      "multi_agents",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/automateinternational",
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure",
+      "ai-ml-platforms-dev-tools/mcp-server",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged",
+      "ai-ml-platforms-dev-tools/product-management-copilot",
+      "ai-ml-platforms-dev-tools/software-for-agents-merged",
+      "ai-ml-platforms-dev-tools/synthetic-data-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/auth.js:18",
+        "route": "/logout",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/auth.routes.js:83",
+        "route": "/logout",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIOnboardingFlowCreator",
+        "path": "backend/src/routes/index.js:38",
+        "route": "/auth/logout",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:30",
+        "route": "/auth/logout",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "aIDocumentationAssistant",
+        "path": "src/pages/api/auth/logout.ts",
+        "route": "/api/auth/logout",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIProductivityHub",
+        "path": "backend/routes/auth.js:273",
+        "route": "/logout",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/setupRoutes.ts:157",
+        "route": "/api/auth/logout",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiDataAnalyst",
+        "path": "backend/src/routes/auth.js:264",
+        "route": "/logout",
+        "originApp": "ai-ml-platforms-dev-tools/synthetic-data-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/auth.js:68",
+        "route": "/logout",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiBusinessAutomation",
+        "path": "backend/src/routes/auth.js:162",
+        "route": "/logout",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/auth.ts:168",
+        "route": "/logout",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      }
+    ]
+  },
+  {
+    "name": "Marketplace Revenue",
+    "canonicalKey": "marketplace revenue",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/dashboard/marketplace-revenue"
+    ],
+    "sourceProjects": [
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/dashboard/marketplace-revenue/page.tsx",
+        "route": "/dashboard/marketplace-revenue",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Match Contact",
+    "canonicalKey": "contact match",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/match-contact"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/nlp.js:41",
+        "route": "/match-contact",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Nl Workflow Drafter",
+    "canonicalKey": "drafter nl workflow",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/nl-workflow-drafter"
+    ],
+    "sourceProjects": [
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/(dashboard)/gap/nl-workflow-drafter/page.tsx",
+        "route": "/gap/nl-workflow-drafter",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Nlp",
+    "canonicalKey": "nlp",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/nlp"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/appointments.js:95",
+        "route": "/nlp",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Nlp Logs",
+    "canonicalKey": "logs nlp",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/NlpLogs",
+      "/nlp-logs"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/App.jsx:72",
+        "route": "/nlp-logs",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/components/Layout.jsx:12",
+        "route": "/nlp-logs",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/Dashboard.jsx:12",
+        "route": "/nlp-logs",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/NlpLogs.jsx",
+        "route": "/NlpLogs",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "No Show Predictor",
+    "canonicalKey": "no predictor show",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/NoShowPredictor"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/NoShowPredictor.jsx",
+        "route": "/NoShowPredictor",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Noshow",
+    "canonicalKey": "noshow",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/noshow"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/ai.js:64",
+        "route": "/noshow",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Noshow Predictor",
+    "canonicalKey": "noshow predictor",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/ai/noshow-predictor"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/App.jsx:76",
+        "route": "/ai/noshow-predictor",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/components/Layout.jsx:20",
+        "route": "/ai/noshow-predictor",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/AIFeatures.jsx:15",
+        "route": "/ai/noshow-predictor",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/Dashboard.jsx:19",
+        "route": "/ai/noshow-predictor",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ocr Pipeline",
+    "canonicalKey": "ocr pipeline",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/ocr-pipeline"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:169",
+        "route": "/gap/ocr-pipeline",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Optimal Time Suggest",
+    "canonicalKey": "optimal suggest time",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/optimal-time-suggest"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/aiBacklog.js:23",
+        "route": "/optimal-time-suggest",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Outcome",
+    "canonicalKey": "outcome",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/noshow/:id/outcome"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/ai.js:66",
+        "route": "/noshow/:id/outcome",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Overdue",
+    "canonicalKey": "overdue",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/overdue"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/contacts.js:12",
+        "route": "/overdue",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Parse",
+    "canonicalKey": "parse",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/parse"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/nlp.js:35",
+        "route": "/parse",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Password Reset Token",
+    "canonicalKey": "password reset token",
+    "aliases": [],
+    "kinds": [
+      "model"
+    ],
+    "routes": [],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "model",
+        "sourceProject": "pdfgenius",
+        "path": "src/models/PasswordResetToken.js",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Pdf Classifier",
+    "canonicalKey": "classifier pdf",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/pdf-classifier"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:170",
+        "route": "/gap/pdf-classifier",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Pricing",
+    "canonicalKey": "pricing",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/Pricing",
+      "/pricing",
+      "pricing"
+    ],
+    "sourceProjects": [
+      "document_management",
+      "pdfgenius",
+      "saas-challengers"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged",
+      "ai-ml-platforms-dev-tools/product-management-copilot"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:76",
+        "route": "/pricing",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/Pricing/index.js",
+        "route": "/Pricing",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "saas-challengers",
+        "path": "frontend/src/App.tsx:75",
+        "route": "pricing",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "document_management",
+        "path": "frontend/src/app/sitemap/page.tsx:17",
+        "route": "/pricing",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      }
+    ]
+  },
+  {
+    "name": "Process",
+    "canonicalKey": "process",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/:id/process",
+      "/ocr/process",
+      "/process"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP",
+      "document_management",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged",
+      "ai-ml-platforms-dev-tools/product-management-copilot"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/voice.js:16",
+        "route": "/process",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/documents.routes.js:389",
+        "route": "/:id/process",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "document_management",
+        "path": "ai-services/main.py:162",
+        "route": "/ocr/process",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      }
+    ]
+  },
+  {
+    "name": "Process Document",
+    "canonicalKey": "document process",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/process-document"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/document.routes.js:64",
+        "route": "/process-document",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Processing Job",
+    "canonicalKey": "job processing",
+    "aliases": [],
+    "kinds": [
+      "model"
+    ],
+    "routes": [],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "model",
+        "sourceProject": "pdfgenius",
+        "path": "src/models/ProcessingJob.js",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Quick",
+    "canonicalKey": "quick",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/quick"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/comparison.routes.js:209",
+        "route": "/quick",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Rag Chat",
+    "canonicalKey": "chat rag",
+    "aliases": [],
+    "kinds": [
+      "model",
+      "page"
+    ],
+    "routes": [
+      "/RagChat",
+      "/ai/rag-chat",
+      "/rag-chat"
+    ],
+    "sourceProjects": [
+      "AIAgentMemoryStore",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/agent-observability-plus",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "model",
+        "sourceProject": "pdfgenius",
+        "path": "src/models/RagChat.js",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:133",
+        "route": "/rag-chat",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/RagChat/index.js",
+        "route": "/RagChat",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAgentMemoryStore",
+        "path": "frontend/src/App.js:94",
+        "route": "/ai/rag-chat",
+        "originApp": "ai-ml-platforms-dev-tools/agent-observability-plus"
+      }
+    ]
+  },
+  {
+    "name": "Rag Multilingual",
+    "canonicalKey": "multilingual rag",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/rag-multilingual"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/aiExtras.routes.js:72",
+        "route": "/rag-multilingual",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Rank",
+    "canonicalKey": "rank",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/rank"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/waitlistFillOptimizer.js:16",
+        "route": "/rank",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Rbac",
+    "canonicalKey": "rbac",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/rbac",
+      "/rbac"
+    ],
+    "sourceProjects": [
+      "ai-operating-system-for-companies",
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "ai-operating-system-for-companies",
+        "path": "frontend/src/App.tsx:84",
+        "route": "/rbac",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/(dashboard)/gap/rbac/page.tsx",
+        "route": "/gap/rbac",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Recurring Patterns",
+    "canonicalKey": "pattern recurring",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/recurring-patterns"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/aiExtras.js:40",
+        "route": "/recurring-patterns",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Redline Decision",
+    "canonicalKey": "decision redline",
+    "aliases": [],
+    "kinds": [
+      "model"
+    ],
+    "routes": [],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "model",
+        "sourceProject": "pdfgenius",
+        "path": "src/models/RedlineDecision.js",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Reminders",
+    "canonicalKey": "reminder",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/Reminders",
+      "/reminders"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/App.jsx:71",
+        "route": "/reminders",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/components/Layout.jsx:11",
+        "route": "/reminders",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/Dashboard.jsx:11",
+        "route": "/reminders",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/Reminders.jsx",
+        "route": "/Reminders",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Replay Debugger",
+    "canonicalKey": "debugger replay",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/replay-debugger"
+    ],
+    "sourceProjects": [
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/(dashboard)/gap/replay-debugger/page.tsx",
+        "route": "/gap/replay-debugger",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Reschedule",
+    "canonicalKey": "reschedule",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/reschedule"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/ai.js:72",
+        "route": "/reschedule",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Reschedule Suggester",
+    "canonicalKey": "reschedule suggester",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/RescheduleSuggester",
+      "/ai/reschedule-suggester"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/App.jsx:77",
+        "route": "/ai/reschedule-suggester",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/components/Layout.jsx:21",
+        "route": "/ai/reschedule-suggester",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/AIFeatures.jsx:23",
+        "route": "/ai/reschedule-suggester",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/Dashboard.jsx:20",
+        "route": "/ai/reschedule-suggester",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/RescheduleSuggester.jsx",
+        "route": "/RescheduleSuggester",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Reset Password",
+    "canonicalKey": "password reset",
+    "aliases": [
+      "Password Resets"
+    ],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/ResetPassword",
+      "/api/auth/reset-password",
+      "/auth/reset-password",
+      "/password-resets",
+      "/reset-password"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP",
+      "AIDynamiclocationaware",
+      "AIEmailTriageResponseAgent",
+      "AIKnowledgeBaseWikiGenerator",
+      "AIOnboardingFlowCreator",
+      "AIProductivityHub",
+      "AiBusinessAutomation",
+      "AiDataAnalyst",
+      "aIDocumentationAssistant",
+      "ai_business_business_automation",
+      "document_management",
+      "merged2",
+      "multi_agents",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/automateinternational",
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure",
+      "ai-ml-platforms-dev-tools/dynamiclocationaware",
+      "ai-ml-platforms-dev-tools/mcp-server",
+      "ai-ml-platforms-dev-tools/meeting-agent",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged",
+      "ai-ml-platforms-dev-tools/product-management-copilot",
+      "ai-ml-platforms-dev-tools/software-for-agents-merged",
+      "ai-ml-platforms-dev-tools/synthetic-data-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/auth.js:16",
+        "route": "/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/App.jsx:60",
+        "route": "/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/ResetPassword.jsx",
+        "route": "/ResetPassword",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:71",
+        "route": "/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/ResetPassword/index.js",
+        "route": "/ResetPassword",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/auth.routes.js:211",
+        "route": "/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIOnboardingFlowCreator",
+        "path": "backend/src/routes/index.js:31",
+        "route": "/auth/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:32",
+        "route": "/auth/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/App.js:72",
+        "route": "/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/pages/ResetPassword.js",
+        "route": "/ResetPassword",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "aIDocumentationAssistant",
+        "path": "src/pages/api/auth/reset-password.ts",
+        "route": "/api/auth/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "aIDocumentationAssistant",
+        "path": "src/pages/reset-password.tsx",
+        "route": "/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/password-resets.ts:102",
+        "route": "/password-resets",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "document_management",
+        "path": "backend/src/routes/password-resets.ts:24",
+        "route": "/password-resets",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "document_management",
+        "path": "frontend/src/app/password-resets/page.tsx",
+        "route": "/password-resets",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIProductivityHub",
+        "path": "backend/routes/auth.js:160",
+        "route": "/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIEmailTriageResponseAgent",
+        "path": "backend/src/routes/auth.js:131",
+        "route": "/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiDataAnalyst",
+        "path": "backend/src/routes/auth.js:229",
+        "route": "/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/synthetic-data-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDynamiclocationaware",
+        "path": "server/routes/auth.js:113",
+        "route": "/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "multi_agents",
+        "path": "backend/src/routes/auth.js:92",
+        "route": "/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiBusinessAutomation",
+        "path": "backend/src/routes/auth.js:129",
+        "route": "/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/auth.ts:335",
+        "route": "/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "ai_business_business_automation",
+        "path": "frontend/src/app/reset-password/page.tsx",
+        "route": "/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "merged2",
+        "path": "energy-environment-agriculture/unified/original-source/AIAgricultureAssistant/backend/routes/auth.js:211",
+        "route": "/reset-password",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      }
+    ]
+  },
+  {
+    "name": "Resource Allocator",
+    "canonicalKey": "allocator resource",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/ResourceAllocator",
+      "/ai/resource-allocator"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/App.jsx:78",
+        "route": "/ai/resource-allocator",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/components/Layout.jsx:22",
+        "route": "/ai/resource-allocator",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/AIFeatures.jsx:31",
+        "route": "/ai/resource-allocator",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/Dashboard.jsx:21",
+        "route": "/ai/resource-allocator",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/ResourceAllocator.jsx",
+        "route": "/ResourceAllocator",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Retry",
+    "canonicalKey": "retry",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/api/queue/jobs/:id/retry",
+      "/jobs/:id/retry"
+    ],
+    "sourceProjects": [
+      "company-brain",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "server.js:137",
+        "route": "/api/queue/jobs/:id/retry",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "company-brain",
+        "path": "backend/routes/ingestion.js:165",
+        "route": "/jobs/:id/retry",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
+    "name": "Roi",
+    "canonicalKey": "roi",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/roi"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/aiExtras.js:43",
+        "route": "/roi",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/aiExtras.js:44",
+        "route": "/roi",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Satisfaction Score",
+    "canonicalKey": "satisfaction score",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/satisfaction-score"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/aiBacklog.js:20",
+        "route": "/satisfaction-score",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Send Due",
+    "canonicalKey": "due send",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/send-due"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/reminders.js:15",
+        "route": "/send-due",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Shared Components",
+    "canonicalKey": "component shared",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/dashboard/shared-components"
+    ],
+    "sourceProjects": [
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/dashboard/shared-components/page.tsx",
+        "route": "/dashboard/shared-components",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Signup",
+    "canonicalKey": "signup",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/Signup",
+      "/signup"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:69",
+        "route": "/signup",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/Signup/index.js",
+        "route": "/Signup",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/auth.routes.js:10",
+        "route": "/signup",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Sla Monitoring",
+    "canonicalKey": "monitoring sla",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/sla-monitoring"
+    ],
+    "sourceProjects": [
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/(dashboard)/gap/sla-monitoring/page.tsx",
+        "route": "/gap/sla-monitoring",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Sso Enterprise",
+    "canonicalKey": "enterprise sso",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/sso-enterprise"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:178",
+        "route": "/gap/sso-enterprise",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Stream",
+    "canonicalKey": "stream",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/:id/messages/stream",
+      "/:id/stream",
+      "/ai/generate/stream",
+      "/analyze-process/stream",
+      "/analyze/:documentId/stream",
+      "/dashboard/replays/[id]/stream",
+      "/generate/stream",
+      "/stream",
+      "/summarize/stream",
+      "/vendor-score/stream"
+    ],
+    "sourceProjects": [
+      "AIBrowserExtensionPlatform",
+      "AIDigitalTwinPlatform",
+      "AIKnowledgeBaseWikiGenerator",
+      "AIMultiAgentSimulationPlatform",
+      "AISyntheticDataGenerator",
+      "AIassistant",
+      "AiBusinessAutomation",
+      "ai_business_business_automation",
+      "noCodeAIAgency",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/assistant",
+      "ai-ml-platforms-dev-tools/automateinternational",
+      "ai-ml-platforms-dev-tools/browser-extension-platform",
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure",
+      "ai-ml-platforms-dev-tools/mcp-server",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged",
+      "ai-ml-platforms-dev-tools/rag-platform",
+      "ai-ml-platforms-dev-tools/synthetic-data-generator"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/dashboard/replays/[id]/stream/page.tsx",
+        "route": "/dashboard/replays/[id]/stream",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/ai.routes.js:303",
+        "route": "/analyze/:documentId/stream",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:162",
+        "route": "/ai/generate/stream",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIBrowserExtensionPlatform",
+        "path": "backend/routes/ai.js:211",
+        "route": "/summarize/stream",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDigitalTwinPlatform",
+        "path": "server/routes/conversations.js:254",
+        "route": "/:id/messages/stream",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISyntheticDataGenerator",
+        "path": "backend/routes/datasets.js:572",
+        "route": "/generate/stream",
+        "originApp": "ai-ml-platforms-dev-tools/synthetic-data-generator"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIassistant",
+        "path": "backend/routes/aiAnalysis.js:272",
+        "route": "/stream",
+        "originApp": "ai-ml-platforms-dev-tools/assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMultiAgentSimulationPlatform",
+        "path": "backend/routes/simulations.js:159",
+        "route": "/:id/stream",
+        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiBusinessAutomation",
+        "path": "backend/src/routes/aiStream.js:21",
+        "route": "/analyze-process/stream",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/ai.ts:1265",
+        "route": "/vendor-score/stream",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
+      }
+    ]
+  },
+  {
+    "name": "Stream Generate",
+    "canonicalKey": "generate stream",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/stream-generate"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/aiExtras.routes.js:99",
+        "route": "/stream-generate",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Structured Export",
+    "canonicalKey": "export structured",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/structured-export"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:172",
+        "route": "/gap/structured-export",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Suggest Reminders",
+    "canonicalKey": "reminder suggest",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/suggest-reminders"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/nlp.js:44",
+        "route": "/suggest-reminders",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Suggestions",
+    "canonicalKey": "suggestion",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/ai/suggestions",
+      "/suggestions"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP",
+      "AIKnowledgeBaseWikiGenerator"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/nlp.js:36",
+        "route": "/suggestions",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/routes/index.js:168",
+        "route": "/ai/suggestions",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      }
+    ]
+  },
+  {
+    "name": "Support Tickets",
+    "canonicalKey": "support ticket",
+    "aliases": [],
+    "kinds": [
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/dashboard/support-tickets"
+    ],
+    "sourceProjects": [
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "navigation",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/components/layout/Sidebar.tsx:60",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/dashboard/support-tickets/page.tsx",
+        "route": "/dashboard/support-tickets",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Table Extraction",
+    "canonicalKey": "extraction table",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/TableExtraction",
+      "/table-extraction"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:104",
+        "route": "/table-extraction",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/pages/TableExtraction/index.js",
+        "route": "/TableExtraction",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Table Id",
+    "canonicalKey": "id table",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/tables/:tableId",
+      "/tables/single/:tableId"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/extraction.routes.js:105",
+        "route": "/tables/single/:tableId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/extraction.routes.js:148",
+        "route": "/tables/:tableId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/extraction.routes.js:251",
+        "route": "/tables/:tableId",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Tables",
+    "canonicalKey": "table",
+    "aliases": [
+      "Table"
+    ],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/export/:table",
+      "/tables"
+    ],
+    "sourceProjects": [
+      "dynamic-software-interfaces",
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged",
+      "ai-ml-platforms-dev-tools/software-for-agents-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/search.routes.js:127",
+        "route": "/tables",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "dynamic-software-interfaces",
+        "path": "backend/routes/utility.js:25",
+        "route": "/export/:table",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+      }
+    ]
+  },
+  {
+    "name": "Team Consensus",
+    "canonicalKey": "consensus team",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/team-consensus"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/aiExtras.js:47",
+        "route": "/team-consensus",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Template Recommendation",
+    "canonicalKey": "recommendation template",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/template-recommendation"
+    ],
+    "sourceProjects": [
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/(dashboard)/gap/template-recommendation/page.tsx",
+        "route": "/gap/template-recommendation",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Terms And Conditions",
+    "canonicalKey": "and condition terms",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/terms-and-conditions"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:80",
+        "route": "/terms-and-conditions",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Translation Rag",
+    "canonicalKey": "rag translation",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/translation-rag"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:171",
+        "route": "/gap/translation-rag",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Try Cloud Storage If Document Storage Path Try Const Url Await Storage Service Get Presigned Url Document Storage Path Return Res Json Success True Download Url Url Catch Err Console Log",
+    "canonicalKey": "await catch cloud console const document download err get if json log path presigned res return service storage success true try url",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      ", filePath);\n      if (fs.existsSync(filePath)) {\n        return res.download(filePath, document.original_name);\n      }\n    }\n\n    // Try cloud storage\n    if (document.storage_path) {\n      try {\n        const url = await storageService.getPresignedUrl(document.storage_path);\n        return res.json({\n          success: true,\n          downloadUrl: url\n        });\n      } catch (err) {\n        console.log("
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/routes/documents.routes.js:470",
+        "route": ", filePath);\n      if (fs.existsSync(filePath)) {\n        return res.download(filePath, document.original_name);\n      }\n    }\n\n    // Try cloud storage\n    if (document.storage_path) {\n      try {\n        const url = await storageService.getPresignedUrl(document.storage_path);\n        return res.json({\n          success: true,\n          downloadUrl: url\n        });\n      } catch (err) {\n        console.log(",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Tz Reschedule",
+    "canonicalKey": "reschedule tz",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/tz-reschedule"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/aiExtras.js:22",
+        "route": "/tz-reschedule",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Upcoming",
+    "canonicalKey": "upcoming",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/upcoming"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/appointments.js:23",
+        "route": "/upcoming",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/customViews.js:107",
+        "route": "/upcoming",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Visual Builder",
+    "canonicalKey": "builder visual",
+    "aliases": [],
+    "kinds": [
+      "navigation"
+    ],
+    "routes": [],
+    "sourceProjects": [
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "navigation",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/components/layout/Sidebar.tsx:35",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Voice Commands",
+    "canonicalKey": "command voice",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/VoiceCommands",
+      "/voice-commands"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/App.jsx:73",
+        "route": "/voice-commands",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/components/Layout.jsx:13",
+        "route": "/voice-commands",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/Dashboard.jsx:13",
+        "route": "/voice-commands",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/VoiceCommands.jsx",
+        "route": "/VoiceCommands",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Waitlist Fill Optimizer",
+    "canonicalKey": "fill optimizer waitlist",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/WaitlistFillOptimizer",
+      "/waitlist-fill-optimizer"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/App.jsx:83",
+        "route": "/waitlist-fill-optimizer",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/WaitlistFillOptimizer.jsx",
+        "route": "/WaitlistFillOptimizer",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Watermarking Drm",
+    "canonicalKey": "drm watermarking",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap/watermarking-drm"
+    ],
+    "sourceProjects": [
+      "pdfgenius"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pdfgenius",
+        "path": "src/App.js:175",
+        "route": "/gap/watermarking-drm",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "White Label",
+    "canonicalKey": "label white",
+    "aliases": [],
+    "kinds": [
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/dashboard/white-label",
+      "/white-label"
+    ],
+    "sourceProjects": [
+      "luranAI",
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai",
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "navigation",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/components/layout/Sidebar.tsx:45",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/dashboard/white-label/page.tsx",
+        "route": "/dashboard/white-label",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "luranAI",
+        "path": "src/components/layout/Sidebar.tsx:187",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/white-label/page.tsx",
+        "route": "/white-label",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  }
+]

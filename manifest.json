@@ -1,0 +1,30 @@
+{
+  "id": "pdfgenius-merged",
+  "title": "Pdfgenius App",
+  "industry": "AI/ML Platforms & Dev Tools",
+  "industryId": "ai-ml-platforms-dev-tools",
+  "specialization": "Pdfgenius",
+  "sourcePlatformGroup": "developer-productivity-platform",
+  "sources": [
+    "AIAppointmentSchedulerwithNLP",
+    "noCodeAIAgency",
+    "pdf_reader",
+    "pdfgenius"
+  ],
+  "featureCount": 140,
+  "candidateFeatureCount": 229,
+  "eliminatedSimilarFeatures": 89,
+  "evidenceCount": 412,
+  "aiPageCount": 0,
+  "sourceAIPageCount": 0,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 2,
+    "seededTables": 9,
+    "seededRows": 192
+  },
+  "visibleFeatureCount": 12,
+  "featureVisibilityMode": "seeded-or-ai"
+}
