@@ -52,6 +52,50 @@
     ]
   },
   {
+    "name": "AI Features",
+    "canonicalKey": "ai",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/AIFeatures",
+      "/dashboard/ai"
+    ],
+    "sourceProjects": [
+      "AIAppointmentSchedulerwithNLP",
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/AIFeatures.jsx",
+        "route": "/AIFeatures",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/dashboard/ai/page.tsx:1",
+        "route": "/dashboard/ai",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/components/layout/Sidebar.tsx:65",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
     "name": "AI Usage",
     "canonicalKey": "ai usage",
     "aliases": [],
@@ -335,7 +379,6 @@
     "routes": [
       "/agents/bulk-delete",
       "/agents/bulk-update",
-      "/ai/faqs/bulk",
       "/articles/bulk-delete",
       "/articles/bulk-update",
       "/bulk",
@@ -394,13 +437,6 @@
         "path": "backend/routes/recordings.js:112",
         "route": "/sessions/:id/events/bulk",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "backend/src/routes/index.js:217",
-        "route": "/ai/faqs/bulk",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
         "kind": "api",
@@ -1126,6 +1162,32 @@
         "sourceProject": "AIAppointmentSchedulerwithNLP",
         "path": "backend/src/routes/ai.js:93",
         "route": "/conflicts",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      }
+    ]
+  },
+  {
+    "name": "Decision",
+    "canonicalKey": "decision",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/governed/GovernedConsole?tool=decision"
+    ],
+    "sourceProjects": [
+      "noCodeAIAgency"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/governed/GovernedConsole.tsx:1",
+        "route": "/governed/GovernedConsole?tool=decision",
         "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
       }
     ]
@@ -3247,39 +3309,36 @@
   {
     "name": "Recommendation",
     "canonicalKey": "recommendation",
-    "aliases": [
-      "Recommendations"
-    ],
+    "aliases": [],
     "kinds": [
-      "api",
+      "ai-page",
       "page"
     ],
     "routes": [
-      "/recommendation",
-      "/recommendations"
+      "/governed/GovernedConsole?tool=recommendations",
+      "/recommendation"
     ],
     "sourceProjects": [
-      "ai_business_business_automation",
+      "noCodeAIAgency",
       "pdfgenius"
     ],
     "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/automateinternational",
       "ai-ml-platforms-dev-tools/pdfgenius-merged"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "noCodeAIAgency",
+        "path": "src/app/governed/GovernedConsole.tsx:1",
+        "route": "/governed/GovernedConsole?tool=recommendations",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
       {
         "kind": "page",
         "sourceProject": "pdfgenius",
         "path": "src/routes/ai-verification.routes.js:20",
         "route": "/recommendation",
         "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "ai_business_business_automation",
-        "path": "backend/src/routes/ai.ts:114",
-        "route": "/recommendations",
-        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
       }
     ]
   },

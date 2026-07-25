@@ -3,7 +3,7 @@
 Industry: **AI/ML Platforms & Dev Tools**  
 Specialization: **Pdfgenius**
 
-This standalone application consolidates source-backed capabilities into 106 optimized features, including 6 visible data-backed or AI-enabled views. Its public demo SQLite database contains 97 sanitized source rows across 6 imported tables and 120 operational workflow records.
+This standalone application consolidates source-backed capabilities into 108 optimized features, including 9 visible data-backed or AI-enabled views. Its public demo SQLite database contains 97 sanitized source rows across 6 imported tables and 120 operational workflow records.
 
 ## Run locally
 
