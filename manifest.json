@@ -11,20 +11,20 @@
     "pdf_reader",
     "pdfgenius"
   ],
-  "featureCount": 140,
-  "candidateFeatureCount": 229,
-  "eliminatedSimilarFeatures": 89,
-  "evidenceCount": 412,
+  "featureCount": 106,
+  "candidateFeatureCount": 185,
+  "eliminatedSimilarFeatures": 79,
+  "evidenceCount": 334,
   "aiPageCount": 0,
   "sourceAIPageCount": 0,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
   "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
   "database": "database.sqlite",
   "databaseSeed": {
-    "seededProjects": 2,
-    "seededTables": 9,
-    "seededRows": 192
+    "seededProjects": 1,
+    "seededTables": 6,
+    "seededRows": 97
   },
-  "visibleFeatureCount": 12,
+  "visibleFeatureCount": 6,
   "featureVisibilityMode": "seeded-or-ai"
 }
